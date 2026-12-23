@@ -45,11 +45,16 @@ class browseActivityTest(unittest.TestCase):
 
         #visitor visits the home page
         self.browser.get("http://localhost:8000")
-        #nav links are visible to the visitor
-        html_content = self.browser.find_element(By.TAG_NAME,"header").text
-        self.assertIn("<nav>", html_content, "no nav tags found")
-        #visitor clicks link on home page to visit browse activity page
 
+        #nav elements are visible to the visitor
+        self.assertTrue(self.browser.find_element(By.ID,"navigation_container"))
+
+        #activity page link is visible to the visitor
+        nav_content = self.browser.find_element(By.ID,"navigation_container").text
+        self.assertIn("Activity",nav_content)
+
+        #visitor clicks link on home page to visit browse activity page
+        
         #Visitor can see the tab title that shows the purpose of the page
 
         #visitor can see the top level heading that identifies the page
@@ -59,6 +64,7 @@ class browseActivityTest(unittest.TestCase):
         #Visitor can see a list of activity items that have been added by other users. 
 
         #visitor can click on activity item to see more information about it
-    
+        self.fail("all current tests complete and clear")
+
 if __name__ == "__main__":
     unittest.main()
