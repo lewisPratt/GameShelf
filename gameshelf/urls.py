@@ -16,9 +16,10 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path
-from game_manager.views import  index as gameManagerIndex
+import game_manager.views 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', gameManagerIndex, name='index')
+    path('', game_manager.views.index, name='index'),
+    path('activity/', game_manager.views.activity, name='activity'),
 ]

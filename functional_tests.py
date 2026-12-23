@@ -31,6 +31,34 @@ class NewVisitorTest(unittest.TestCase):
         #visitor can see a list of recently added games that other people have added to their collections. 
 
         self.fail('all current tests completed')
-        
+
+
+class browseActivityTest(unittest.TestCase):
+
+    def setUp(self):
+        self.browser = webdriver.Firefox()
+
+    def tearDown(self):
+        self.browser.quit()
+
+    def test_can_browse_activity(self):
+
+        #visitor visits the home page
+        self.browser.get("http://localhost:8000")
+        #nav links are visible to the visitor
+        html_content = self.browser.find_element(By.TAG_NAME,"header").text
+        self.assertIn("<nav>", html_content, "no nav tags found")
+        #visitor clicks link on home page to visit browse activity page
+
+        #Visitor can see the tab title that shows the purpose of the page
+
+        #visitor can see the top level heading that identifies the page
+
+        #visitor can see a paragraph describing the purpose of the browse page
+
+        #Visitor can see a list of activity items that have been added by other users. 
+
+        #visitor can click on activity item to see more information about it
+    
 if __name__ == "__main__":
     unittest.main()
