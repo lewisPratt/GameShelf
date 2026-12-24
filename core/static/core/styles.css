@@ -5,12 +5,23 @@ body{
 header{
     width:100%;
 }
+a{
+    text-decoration: none;
+    color:black;
+    transition:.3s;
+}
+a:hover{
+    color:white;
+}
 h1{
     font-size:3rem;
 }
 #navigation-container{
     background-color: lightgray;
     width:100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 #navigation-container ol{
     display:flex;
@@ -18,18 +29,48 @@ h1{
     align-items: center;
     margin:0;
     
+    
 }
 #navigation-container li{
     display:inline-block;
-    font-size:1.4rem;
+    font-size:1.2rem;
     padding:10px 20px;
     font-family: monospace
 }
-
+#navigation-container h1{
+    margin:0 0 0 25px;
+    font-size:1.4rem;
+}
 #main-content{
 display: flex;
 justify-content: center;
 align-items: center;
 font-family:monospace;
 flex-direction: column;
+padding:50px;
+}
+
+#activity-section{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:20px;
+}
+.activity-item{
+    flex-basis:350px;
+    border:2px solid black;
+    height:300px;
+    flex-direction: column;
+    display: flex;
+}
+.activity-item header{
+    height:60%;
+    border-bottom: 1px solid black;
+}
+.activity-item footer{
+    display:flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    background:Red;
+    flex-grow: 1;
 }
