@@ -29,5 +29,7 @@ h1{
 #main-content{
 display: flex;
 justify-content: center;
+align-items: center;
 font-family:monospace;
+flex-direction: column;
 }
