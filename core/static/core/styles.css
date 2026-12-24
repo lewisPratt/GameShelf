@@ -1,0 +1,33 @@
+body{
+    margin:0;
+    padding:0;
+}
+header{
+    width:100%;
+}
+h1{
+    font-size:3rem;
+}
+#navigation-container{
+    background-color: lightgray;
+    width:100%;
+}
+#navigation-container ol{
+    display:flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin:0;
+    
+}
+#navigation-container li{
+    display:inline-block;
+    font-size:1.4rem;
+    padding:10px 20px;
+    font-family: monospace
+}
+
+#main-content{
+display: flex;
+justify-content: center;
+font-family:monospace;
+}

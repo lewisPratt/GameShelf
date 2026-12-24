@@ -22,11 +22,15 @@ class NewVisitorTest(unittest.TestCase):
         self.assertIn("Game Shelf - Keep track of your collection",self.browser.title, f"title is {self.browser.title}")
 
         #visitor can see a header element with the app name 
-        header_text = self.browser.find_element(By.ID, 'index_header').text
+        header_text = self.browser.find_element(By.ID, 'index-header').text
         self.assertIn("Game Shelf",header_text, "no top level header found}")
-        #visitor can see links to game add page, browse page and /login page. 
 
+        #visitor can see links to game add page, browse page and /login page. 
+        nav_content = self.browser.find_element(By.ID,"navigation-container").text
+        self.assertIn("Activity",nav_content)
+        
         #visitor can see a paragraph that explains the sites purpose and how to use.
+        self.assertTrue(self.browser.find_element(By.ID,"welcome-paragraph"))
 
         #visitor can see a list of recently added games that other people have added to their collections. 
 
@@ -47,10 +51,10 @@ class browseActivityTest(unittest.TestCase):
         self.browser.get("http://localhost:8000")
 
         #nav elements are visible to the visitor
-        self.assertTrue(self.browser.find_element(By.ID,"navigation_container"))
+        self.assertTrue(self.browser.find_element(By.ID,"navigation-container"))
 
         #activity page link is visible to the visitor
-        nav_content = self.browser.find_element(By.ID,"navigation_container").text
+        nav_content = self.browser.find_element(By.ID,"navigation-container").text
         self.assertIn("Activity",nav_content)
 
         #visitor clicks link on home page to visit browse activity page

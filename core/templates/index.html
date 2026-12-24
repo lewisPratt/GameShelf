@@ -1,13 +1,16 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'core/styles.css' %}">
+    
     <title>Game Shelf - Keep track of your collection</title>
 </head>
 <body>
     <header>
-        <nav id="navigation_container">
+        <nav id="navigation-container">
             <ol>
                 <li>Home</li>
                 <li>Activity</li>
@@ -15,6 +18,11 @@
             </ol>
         </nav>
     </header>
-    <h1 id="index_header">Game Shelf</h1>
+    <main>
+        <section id="main-content">
+            <h1 id="index-header">Game Shelf</h1>
+        </section>
+    </main>
+    
 </body>
 </html>
