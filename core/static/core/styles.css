@@ -56,6 +56,10 @@ padding:50px;
     flex-wrap: wrap;
     gap:20px;
 }
+#activity-section h3{
+    width:100%;
+    text-align: center;
+}
 .activity-item{
     flex-basis:350px;
     border:2px solid black;
